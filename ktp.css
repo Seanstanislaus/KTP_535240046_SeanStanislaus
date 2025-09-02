@@ -1,0 +1,265 @@
+.Foto {
+    display                     : flex; 
+    justify-content             : center;
+    position                    : relative; 
+    grid-template-areas         :
+                                 "header header header"
+                                 "kiri tengah kanan"   
+
+}
+
+.Foto img {
+    width                       : 550px; 
+    height                      : 325px;
+    justify-content             : center;
+    
+}
+
+.Hansen {
+    position: absolute;
+    top: 140px;  
+    left: 1010px; 
+    width: 100px; 
+    height: 140px; 
+    object-fit: cover; 
+    border: 1px solid black; 
+
+}
+
+.ttd {
+    position: absolute;
+    top: 325px;  
+    left: 1000px; 
+    width: 7%; 
+    height:7%; 
+    object-fit: cover; 
+    border: none; 
+
+}
+
+.Foto .Judul1 {
+ up                             : 25px;       
+ left                           : 44%;   
+ line-height                    : 0.5; 
+ position                       : absolute;
+ font-weight                    : bold;
+ color                          : black;
+}
+
+.NIM {
+ font-size                      : 1em;
+ bottom                         : 235px; 
+ left                           : 35%; 
+ position                       : absolute;   
+ color                          : black;
+ font-weight                    : bold;
+
+}
+
+.NIM span {
+    Margin-right: 80px;
+}
+
+.NAMA {
+ position: absolute;
+ bottom: 222px; 
+ left: 35%;    
+ color: black;
+ font-weight: bold;
+ font-size: 1em;
+ font-size: smaller;
+}
+
+.NAMA span {
+    Margin-right: 80px;
+}
+
+.TEMPAT {
+ position: absolute;
+ bottom: 208px; 
+ left: 35%;    
+ color: black;
+ font-weight: bold;
+ font-size: 1em;
+ font-size: smaller;
+}
+
+.TEMPAT span {
+    Margin-right: 12px;
+}
+
+.GENDER {
+ position: absolute;
+ bottom: 194px; 
+ left: 35%;    
+ color: black;
+ font-weight: bold;
+ font-size: 1em;
+ font-size: smaller;
+}
+
+.GENDER .Gender{
+    padding-right: 33px;
+}
+
+.GENDER .gender {
+    Margin-right: 95px;
+}
+
+.ALAMAT {
+ position: absolute;
+ bottom: 180px; 
+ left: 35%;    
+ color: black;
+ font-weight: bold;
+ font-size: 1em;
+ font-size: smaller;
+}
+
+.ALAMAT span {
+    Margin-right: 71px;
+}
+
+.Alamat {
+ position: absolute;
+ bottom: 166px; 
+ left: 35%;    
+ color: black;
+ font-weight: bold;
+ font-size: 1em;
+ font-size: smaller;
+}
+
+.Alamat span { 
+ Margin-right: 124px;
+}
+ 
+.RT {
+ position: absolute;
+ bottom: 152px; 
+ left: 35%;    
+ color: black;
+ font-weight: bold;
+ font-size: 1em;
+ font-size: smaller;
+}
+
+.RT span { 
+ Margin-right:35px;
+}
+
+.DESA {
+ position: absolute;
+ bottom: 138px; 
+ left: 35%;    
+ color: black;
+ font-weight: bold;
+ font-size: 1em;
+ font-size: smaller;
+}
+
+.DESA span { 
+ Margin-right:31px;
+}
+
+.KECAMATAN {
+ position: absolute;
+ bottom: 124px; 
+ left: 35%;    
+ color: black;
+ font-weight: bold;
+ font-size: 1em;
+ font-size: smaller;
+}
+
+.KECAMATAN span { 
+ Margin-right:24px;
+}
+
+.AGAMA {
+ position: absolute;
+ bottom: 110px; 
+ left: 35%;    
+ color: black;
+ font-weight: bold;
+ font-size: 1em;
+ font-size: smaller;
+}
+
+.AGAMA span { 
+ Margin-right: 72px;
+}
+
+.STATUS {
+ position: absolute;
+ bottom: 96px; 
+ left: 35%;    
+ color: black;
+ font-weight: bold;
+ font-size: 1em;
+ font-size: smaller;
+}
+
+.STATUS span { 
+ Margin-right: 5px;
+}
+ 
+.PEKERJAAN {
+ position: absolute;
+ bottom: 82px; 
+ left: 35%;    
+ color: black;
+ font-weight: bold;
+ font-size: 1em;
+ font-size: smaller;
+}
+
+.PEKERJAAN span { 
+ Margin-right: 54px;
+}
+
+.KEWARGANEGARAAN {
+ position: absolute;
+ bottom: 68px; 
+ left: 35%;    
+ color: black;
+ font-weight: bold;
+ font-size: 1em;
+ font-size: smaller;
+}
+
+.KEWARGANEGARAAN span { 
+ Margin-right: 7px;
+}
+ 
+.BERLAKU {
+ position: absolute;
+ bottom: 54px; 
+ left: 35%;    
+ color: black;
+ font-weight: bold;
+ font-size: 1em;
+ font-size: smaller;
+}
+
+.BERLAKU span { 
+ Margin-right: 21px;
+}
+
+.PALEMBANG {
+position: absolute;
+ bottom: 94px; 
+ left: 57.5%;    
+ color: black;
+ font-weight: bold;
+ font-size: 11px;
+}
+
+.UMURR {
+position: absolute;
+ bottom: 74px; 
+ left: 59%;    
+ color: black;
+ font-weight: bold;
+ font-size: 11px;
+}
